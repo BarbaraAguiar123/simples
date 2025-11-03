@@ -1,0 +1,62 @@
+:root {
+    /* DEFINIÇÃO DAS CORES BASE (Sempre coloque as cores fixas aqui) */
+    --black: #000000;
+    --green: #00FF00;
+    --white: #FFFFFF;
+    --gray: #F0F0F0;
+    
+    /* VARIÁVEIS DO TEMA INICIAL (light-theme) */
+    --bg: var(--white); 
+    --fontColor: var(--black); 
+}
+
+/* O SEU BODY DEVE COMEÇAR AQUI */
+body {
+    font-family: monospace;
+    background-color: var(--bg);
+    color: var(--fontColor);
+}
+/* ... O resto do seu CSS continua ... */
+
+body {
+
+font-family: monospace;
+    background-color: var(--bg); 
+    color: var(--fontColor);
+}
+
+ul {
+
+font-family: helvética;
+
+}
+
+li {
+
+list-style: circle;
+
+}
+
+.list {
+
+list-style: square;
+
+}
+
+#msg {
+
+font-family: monospace;
+
+}
+
+.light-theme {
+
+--bg:var(--white);
+--fontColor: var(--black);
+}
+
+.dark-theme {
+
+    --bg:var(--black);
+--fontColor: var(--green);
+}
